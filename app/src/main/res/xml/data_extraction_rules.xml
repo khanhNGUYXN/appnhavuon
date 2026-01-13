@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Exclude Room database files -->
+        <exclude domain="database" path="smart_garden_database" />
+    </cloud-backup>
+</data-extraction-rules>
